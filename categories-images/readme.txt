@@ -2,8 +2,8 @@
 Contributors: elzahlan
 Tags: category image, taxonomy image, tag image, categories images, category thumb
 Requires at least: 4.0
-Tested up to: 6.9.4
-Stable tag: 3.3.4
+Tested up to: 7.2
+Stable tag: 3.3.5
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -58,6 +58,9 @@ Please check the documentation page:
 https://zahlan.net/blog/2012/06/categories-images/
 
 == Changelog ==
+
+= 3.3.5 =
+* Bug Fix: Added the missing `z_taxonomy_image_url` field to tags in the WordPress REST API.
 
 = 3.3.4 =
 * Security: Fixed stored XSS in the `[z_taxonomy_image]` shortcode by escaping fallback and stored image URLs when `format="url"`.
